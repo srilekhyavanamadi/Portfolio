@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanamadi Srilekhya | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+    position:sticky;
+    top:0;
+    background:#0f172a;
+    z-index:100;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.hero-text h1{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.hero-text h2{
+    font-size:28px;
+    color:#cbd5e1;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    color:#cbd5e1;
+    max-width:600px;
+}
+
+.hero-img{
+    flex:1;
+    text-align:center;
+}
+
+.hero-img img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #38bdf8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:#000;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+}
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:50px;
+    color:#38bdf8;
+}
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.education-card,
+.cert-card,
+.project-card,
+.skill-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.education-card:hover,
+.cert-card:hover,
+.project-card:hover,
+.skill-card:hover{
+    transform:translateY(-5px);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.skill-card h3{
+    margin-bottom:10px;
+    color:#38bdf8;
+}
+
+.project-card h3{
+    margin-bottom:10px;
+    color:#38bdf8;
+}
+
+.project-card p{
+    color:#cbd5e1;
+}
+
+.cert-card{
+    color:#cbd5e1;
+}
+
+.achievement ul{
+    max-width:800px;
+    margin:auto;
+}
+
+.achievement li{
+    margin-bottom:15px;
+    background:#1e293b;
+    padding:15px;
+    border-radius:10px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+    color:#cbd5e1;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #334155;
+    color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+    padding-top:40px;
+}
+
+.hero-text h1{
+    font-size:40px;
+}
+
+.hero-img img{
+    width:250px;
+    height:250px;
+    margin-bottom:30px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+<div class="logo">Srilekhya</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#certifications">Certifications</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+<h3>Hello, I'm</h3>
+<h1>Vanamadi Srilekhya</h1>
+
+<h2>
+B.Tech CSE Student |
+Java Developer |
+Web Developer |
+AWS Cloud Computing Enthusiast
+</h2>
+
+<p>
+Highly motivated and detail-oriented aspiring software developer
+with strong knowledge of Java, Python, C, SQL, Web Technologies,
+and AWS Cloud Computing. Passionate about problem-solving,
+logical thinking, and building efficient software solutions.
+</p>
+
+<a href="#" class="btn">Download Resume</a>
+</div>
+
+
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+I am currently pursuing B.Tech in Computer Science Engineering at
+Lakireddy Bali Reddy College of Engineering with a CGPA of 9.37.
+I enjoy building web applications, exploring cloud technologies,
+and solving real-world problems through software development.
+My interests include Java Development, Python Programming,
+Cloud Computing, Artificial Intelligence, and Full Stack Web Development.
+</div>
+</section>
+
+<section id="education">
+<h2 class="section-title">Education</h2>
+
+<div class="grid">
+
+<div class="education-card">
+<h3>B.Tech Computer Science Engineering</h3>
+<p>Lakireddy Bali Reddy College of Engineering</p>
+<p>2024 - 2028</p>
+<p>CGPA: 9.37</p>
+</div>
+
+<div class="education-card">
+<h3>Intermediate</h3>
+<p>Narayana Junior College</p>
+<p>2022 - 2024</p>
+<p>89.2%</p>
+</div>
+
+<div class="education-card">
+<h3>Secondary Education</h3>
+<p>Narayana EM School</p>
+<p>2021 - 2022</p>
+<p>95.1 GPA</p>
+</div>
+
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Skills</h2>
+
+<div class="grid">
+
+<div class="skill-card">
+<h3>Programming</h3>
+<p>Java</p>
+<p>Python</p>
+<p>C Language</p>
+</div>
+
+<div class="skill-card">
+<h3>Web Development</h3>
+<p>HTML</p>
+<p>CSS</p>
+<p>JavaScript</p>
+</div>
+
+<div class="skill-card">
+<h3>Database & Cloud</h3>
+<p>SQL</p>
+<p>AWS Cloud Computing</p>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+
+<div class="grid">
+
+<div class="project-card">
+<h3>Programming Workshop Registration</h3>
+<p>
+Developed a responsive registration web application using
+HTML, CSS, and JavaScript with form validation and participant
+management features.
+</p>
+</div>
+
+<div class="project-card">
+<h3>College Dashboard</h3>
+<p>
+Designed and developed a responsive college dashboard
+providing navigation, real-time information display,
+and an intuitive user interface.
+</p>
+</div>
+
+<div class="project-card">
+<h3>HealthScan AI</h3>
+<p>
+AI-based health screening project that analyzes eye and
+tongue images using Python, OpenCV, and TensorFlow
+to detect possible health conditions.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="certifications">
+<h2 class="section-title">Certifications</h2>
+
+<div class="grid">
+
+<div class="cert-card">AWS Cloud Computing Certification</div>
+
+<div class="cert-card">
+Python Foundation Certification - Infosys Springboard
+</div>
+
+<div class="cert-card">
+Java Basic Certification - HackerRank
+</div>
+
+<div class="cert-card">
+SQL Certification Course
+</div>
+
+<div class="cert-card">
+Python Essentials 1 - Cisco Networking Academy
+</div>
+
+<div class="cert-card">
+Introduction to HTML
+</div>
+
+</div>
+</section>
+
+<section class="achievement">
+<h2 class="section-title">Achievements</h2>
+
+<ul>
+<li>Successfully coordinated Lakshya 2K26 Event.</li>
+<li>Python Foundation Certification Achievement.</li>
+<li>Participated in BIT BATTLE Coding Contest at Shri Vishnu Engineering College for Women.</li>
+<li>Maintained CGPA of 9.37 in Computer Science Engineering.</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+
+<div class="contact">
+
+<p>📧 srilekhyavanamadi@gmail.com</p>
+
+<p>📱 7569545341</p>
+
+<p>
+🔗 LinkedIn:
+<a style="color:#38bdf8;"
+href="https://www.linkedin.com/in/srilekhya-vanamadi-b37534374"
+target="_blank">
+View Profile
+</a>
+</p>
+
+</div>
+</section>
+
+<footer>
+© 2025 Vanamadi Srilekhya | Portfolio Website
+</footer>
+
+</div>
+
+</body>
+</html>
